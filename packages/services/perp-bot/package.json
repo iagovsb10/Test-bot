@@ -1,0 +1,10 @@
+{
+  "name": "@scaffold-eth/perp-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Perp DEX trading bot scaffolding for Extended and Variational",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}

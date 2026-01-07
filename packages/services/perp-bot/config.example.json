@@ -1,0 +1,26 @@
+{
+  "mode": "paper",
+  "exchange": "extended",
+  "symbol": "BTC-PERP",
+  "timeframes": {
+    "higher": "1h",
+    "lower": "3m"
+  },
+  "risk": {
+    "maxLeverage": 3,
+    "maxPositionUsd": 200,
+    "maxDailyTrades": 80,
+    "stopLossAtrMultiplier": 1.5,
+    "takeProfitAtrMultiplier": 2.5
+  },
+  "strategy": {
+    "rangeLookback": 120,
+    "rangeBufferPct": 0.15,
+    "rsiPeriod": 14,
+    "rsiOverbought": 70,
+    "rsiOversold": 30,
+    "emaFast": 20,
+    "emaSlow": 50,
+    "fibLevels": [0.382, 0.5, 0.618]
+  }
+}
